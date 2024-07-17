@@ -14,6 +14,7 @@ Tingkatkan Keamanan Rumah Anda dengan 13 Keunggulan Fortress Pintu Baja!
 - Dilengkapi dengan Slot/Grendel untuk Penguncian Tambahan.
 - Terdapat Lubang Pengintip.
 - Pelindung Karet pada Kusen dan Daun Pintu.
+
 - Lapisan Honeycomb Paper sebagai Penyerap Suara.
 - Lapisan PE-Film untuk Perlindungan Tambahan.
 - Dilengkapi dengan 6 Set Baut Pemasangan.
@@ -33,3 +34,4 @@ Provinsi Jawa Barat Meliputi : Kab Bandung-Soreang, Kab Bandung Barat-Ngamprah, 
 #pintukamartidurdicianjur #pintukamartidurdigarut #pintukamartidurdikarawang #pintukamartidurdimajalengka #pintukamartidurdipurwakarta
 
 Pintu Kamar Tidur  di Cianjur, Pintu Kamar Tidur  di Indramayu, Pintu Kamar Tidur  di Kuningan, Pintu Kamar Tidur  di Pangandaran, Pintu Kamar Tidur  di Subang.
+![blogger6](https://github.com/user-attachments/assets/d670dff1-2f13-4bdb-9953-2e4bc8352796)
